@@ -361,8 +361,9 @@ function Navbar({ onHome, showBack, overHero = false }) {
       <div className="nav-inner">
         <button className="brand" onClick={onHome} aria-label="Home">
           <span className="brand-wn" aria-hidden="true">
-            <span className="brand-w">W</span>
-            <span className="brand-n">n</span>
+            
+            <span className="brand-n">W</span>
+            <span className="brand-w">elmish</span>
           </span>
         </button>
 
